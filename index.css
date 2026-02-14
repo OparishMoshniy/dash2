@@ -1,0 +1,8 @@
+/* 
+  Styles are handled by Tailwind CDN in index.html. 
+  This file is kept for global overrides if needed.
+*/
+body {
+  font-family: 'Montserrat', sans-serif;
+  overscroll-behavior: none;
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Для Дашеньки",
+  "short_name": "Дашенька",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff1f2",
+  "theme_color": "#e11d48",
+  "orientation": "portrait",
+  "icons": []
+}
